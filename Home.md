@@ -2,14 +2,18 @@
 Zurich Film Festival (https://zff.com) is an annual film festival that has been held in Zurich, Switzerland, since 2005. The festival's main focus is to promote emerging filmmakers from all over the world. Wikipedia
 
 ### Tableau Dashboard
-shows the work presemted by festival year, genre, profession and filmmaker's backcatalogue showcased over the years. Please click on the icons to filter or reveal and links to details on ZFF an IMDb
+Tableau Dashboard (https://public.tableau.com/app/profile/claudia.werner/viz/zff/Films) shows the work presemted by festival year, genre, profession and filmmaker's backcatalogue showcased over the years. Please click on the icons to filter or reveal and links to details on ZFF an IMDb
 
 ### Example/Conclusion 1: 
-2021 turns out to be another good year for documentaries
-
 ![](https://github.com/cwerner13/ZurichFilmFestival/blob/main/Screenshot_FILM.png)
 
 ### Example/Conclusion 2: 
-Céline Sciamma returns to ZFF for the fourth time. This time, again as a writer, for Paris, 13th District
-
 ![](https://github.com/cwerner13/ZurichFilmFestival/blob/main/Screenshot_FILMMAKER.png)
+
+### Sources/Disclaimer
+* IMDb Data<br>Information courtesy of IMDb (http://www.imdb.com). Used with permission.
+* Icons <br> Golmin Design https://www.iconfinder.com/iconsets/free-daily-icon-set
+Set name: Ikonate Author: Mikolaj Dobrucki Website: http://www.mikolajdobrucki.com Ikonate is available under the MIT. 
+* Github Repository<br> 
+Data is extracted from IMDb, transformed and loaded into Tableau Public. Python code in Github repository (https://github.com/cwerner13/ZurichFilmFestival)
+
