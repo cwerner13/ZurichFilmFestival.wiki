@@ -16,4 +16,5 @@ Tableau Dashboard (https://public.tableau.com/app/profile/claudia.werner/viz/zff
 Set name: Ikonate Author: Mikolaj Dobrucki Website: http://www.mikolajdobrucki.com Ikonate is available under the MIT. 
 * Github Repository<br> 
 Data is extracted from IMDb, transformed and loaded into Tableau Public. Python code in Github repository (https://github.com/cwerner13/ZurichFilmFestival)
+* Photo by <a href="https://pixnio.com/vintage-photography/history-photography-pictures/tv-film-crew-shooting-at-the-airport-vintage-image">Halter Leo, USFWS</a> on <a href="https://pixnio.com/">Pixnio</a>
 
